@@ -8,9 +8,9 @@ Welcome to the authenticator wiki!
 | **Remaining Tasks** | ![Open Issues](https://img.shields.io/github/milestones/open/mksalin/authenticator/1?color=red) |
 | **Tasks Completed** | ![Closed Issues](https://img.shields.io/github/milestones/closed/mksalin/authenticator/1?color=green) |
 
-| Milestone | Progress Bar | Open Issues | Done |
+| Milestone | Progress | Open | Done |
 | :--- | :--- | :--- | :--- |
-| **Milestone 1** | ![Progress](https://img.shields.io/github/milestones/progress/mksalin/authenticator/1?v=1) | ![Open](https://img.shields.io/github/milestones/details/mksalin/authenticator/1/issues-open?color=red&v=1) | ![Closed](https://img.shields.io/github/milestones/details/mksalin/authenticator/1/issues-closed?color=green&v=1) |
+| **Milestone 1** | ![Progress](https://img.shields.io/github/milestones/progress/mksalin/authenticator/1) | ![Open](https://img.shields.io/github/issues-search/mksalin/authenticator?query=milestone%3A%22Milestone%201%22%20is%3Aopen&label=open&color=red) | ![Closed](https://img.shields.io/github/issues-search/mksalin/authenticator?query=milestone%3A%22Milestone%201%22%20is%3Aclosed&label=closed&color=green) |
 
 ## 🎯 Project Roadmap
 
